@@ -1,0 +1,945 @@
+{
+  "schemaVersion": "1.0.0",
+  "key": "sewer-connections",
+  "title": {
+    "zh": "污水下水道用戶接管概況",
+    "en": "Household Sewer Connections"
+  },
+  "description": {
+    "zh": "依行政區檢視官方每月公布的污水下水道接管戶數與普及率。",
+    "en": "Explore officially published monthly household sewer connection counts and rates by district."
+  },
+  "notice": {
+    "zh": "總計列與各行政區列分開比較，勿重複加總。公布接管普及率保留來源數值，不以三類戶數合計重新計算；三類戶數定義不同。目前僅有一個月份快照，不代表歷史趨勢、個別地址服務狀態或即時處理能力。",
+    "en": "Compare the city total separately from districts; do not add both. The published connection rate is retained rather than recalculated from the combined household categories, which have different definitions. This is one monthly snapshot, not a historical trend, individual-address service status or live treatment capacity."
+  },
+  "publisher": "臺北市政府工務局衛生下水道工程處",
+  "sources": [
+    {
+      "datasetId": "b84b1ca7-90ca-4f1a-a9a5-e706c04dcda2",
+      "title": "臺北市污水下水道用戶接管概況",
+      "pageUrl": "https://data.taipei/dataset/detail?id=b84b1ca7-90ca-4f1a-a9a5-e706c04dcda2",
+      "resourceUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=e307f280-2162-411a-9cb7-79df874ac606",
+      "file": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sha256": "49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf",
+      "retrievedAt": "2026-12-03T00:35:57.271Z"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "connectionRate",
+      "label": {
+        "zh": "公布門牌戶數接管普及率",
+        "en": "Published household sewer connection rate"
+      },
+      "unit": "%"
+    },
+    {
+      "id": "publicConnections",
+      "label": {
+        "zh": "公共污水下水道接管戶數",
+        "en": "Public sewer connected households"
+      },
+      "unit": "households"
+    },
+    {
+      "id": "privateSewerConnections",
+      "label": {
+        "zh": "自設專用污水下水道戶數",
+        "en": "Private sewer households"
+      },
+      "unit": "households"
+    },
+    {
+      "id": "onsiteTreatmentHouseholds",
+      "label": {
+        "zh": "自設污水處理設施戶數",
+        "en": "Onsite wastewater treatment households"
+      },
+      "unit": "households"
+    },
+    {
+      "id": "totalConnections",
+      "label": {
+        "zh": "來源公布三類戶數合計",
+        "en": "Published combined category households"
+      },
+      "unit": "households"
+    },
+    {
+      "id": "totalHouseholds",
+      "label": {
+        "zh": "轄區門牌總戶數",
+        "en": "Registered households in area"
+      },
+      "unit": "households"
+    }
+  ],
+  "records": [
+    {
+      "id": "2026-10:總計:connectionRate",
+      "period": "2026-10",
+      "area": "總計",
+      "metric": "connectionRate",
+      "raw": "83.76",
+      "value": 83.76,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 2
+    },
+    {
+      "id": "2026-10:總計:publicConnections",
+      "period": "2026-10",
+      "area": "總計",
+      "metric": "publicConnections",
+      "raw": "970140",
+      "value": 970140,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 2
+    },
+    {
+      "id": "2026-10:總計:privateSewerConnections",
+      "period": "2026-10",
+      "area": "總計",
+      "metric": "privateSewerConnections",
+      "raw": "828",
+      "value": 828,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 2
+    },
+    {
+      "id": "2026-10:總計:onsiteTreatmentHouseholds",
+      "period": "2026-10",
+      "area": "總計",
+      "metric": "onsiteTreatmentHouseholds",
+      "raw": "6678",
+      "value": 6678,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 2
+    },
+    {
+      "id": "2026-10:總計:totalConnections",
+      "period": "2026-10",
+      "area": "總計",
+      "metric": "totalConnections",
+      "raw": "977646",
+      "value": 977646,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 2
+    },
+    {
+      "id": "2026-10:總計:totalHouseholds",
+      "period": "2026-10",
+      "area": "總計",
+      "metric": "totalHouseholds",
+      "raw": "1158306",
+      "value": 1158306,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 2
+    },
+    {
+      "id": "2026-10:松山區:connectionRate",
+      "period": "2026-10",
+      "area": "松山區",
+      "metric": "connectionRate",
+      "raw": "91.17",
+      "value": 91.17,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 3
+    },
+    {
+      "id": "2026-10:松山區:publicConnections",
+      "period": "2026-10",
+      "area": "松山區",
+      "metric": "publicConnections",
+      "raw": "77581",
+      "value": 77581,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 3
+    },
+    {
+      "id": "2026-10:松山區:privateSewerConnections",
+      "period": "2026-10",
+      "area": "松山區",
+      "metric": "privateSewerConnections",
+      "raw": "0",
+      "value": 0,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 3
+    },
+    {
+      "id": "2026-10:松山區:onsiteTreatmentHouseholds",
+      "period": "2026-10",
+      "area": "松山區",
+      "metric": "onsiteTreatmentHouseholds",
+      "raw": "344",
+      "value": 344,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 3
+    },
+    {
+      "id": "2026-10:松山區:totalConnections",
+      "period": "2026-10",
+      "area": "松山區",
+      "metric": "totalConnections",
+      "raw": "77925",
+      "value": 77925,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 3
+    },
+    {
+      "id": "2026-10:松山區:totalHouseholds",
+      "period": "2026-10",
+      "area": "松山區",
+      "metric": "totalHouseholds",
+      "raw": "85093",
+      "value": 85093,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 3
+    },
+    {
+      "id": "2026-10:信義區:connectionRate",
+      "period": "2026-10",
+      "area": "信義區",
+      "metric": "connectionRate",
+      "raw": "87.24",
+      "value": 87.24,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 4
+    },
+    {
+      "id": "2026-10:信義區:publicConnections",
+      "period": "2026-10",
+      "area": "信義區",
+      "metric": "publicConnections",
+      "raw": "83710",
+      "value": 83710,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 4
+    },
+    {
+      "id": "2026-10:信義區:privateSewerConnections",
+      "period": "2026-10",
+      "area": "信義區",
+      "metric": "privateSewerConnections",
+      "raw": "1",
+      "value": 1,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 4
+    },
+    {
+      "id": "2026-10:信義區:onsiteTreatmentHouseholds",
+      "period": "2026-10",
+      "area": "信義區",
+      "metric": "onsiteTreatmentHouseholds",
+      "raw": "223",
+      "value": 223,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 4
+    },
+    {
+      "id": "2026-10:信義區:totalConnections",
+      "period": "2026-10",
+      "area": "信義區",
+      "metric": "totalConnections",
+      "raw": "83934",
+      "value": 83934,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 4
+    },
+    {
+      "id": "2026-10:信義區:totalHouseholds",
+      "period": "2026-10",
+      "area": "信義區",
+      "metric": "totalHouseholds",
+      "raw": "95959",
+      "value": 95959,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 4
+    },
+    {
+      "id": "2026-10:大安區:connectionRate",
+      "period": "2026-10",
+      "area": "大安區",
+      "metric": "connectionRate",
+      "raw": "86.99",
+      "value": 86.99,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 5
+    },
+    {
+      "id": "2026-10:大安區:publicConnections",
+      "period": "2026-10",
+      "area": "大安區",
+      "metric": "publicConnections",
+      "raw": "113164",
+      "value": 113164,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 5
+    },
+    {
+      "id": "2026-10:大安區:privateSewerConnections",
+      "period": "2026-10",
+      "area": "大安區",
+      "metric": "privateSewerConnections",
+      "raw": "288",
+      "value": 288,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 5
+    },
+    {
+      "id": "2026-10:大安區:onsiteTreatmentHouseholds",
+      "period": "2026-10",
+      "area": "大安區",
+      "metric": "onsiteTreatmentHouseholds",
+      "raw": "179",
+      "value": 179,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 5
+    },
+    {
+      "id": "2026-10:大安區:totalConnections",
+      "period": "2026-10",
+      "area": "大安區",
+      "metric": "totalConnections",
+      "raw": "113631",
+      "value": 113631,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 5
+    },
+    {
+      "id": "2026-10:大安區:totalHouseholds",
+      "period": "2026-10",
+      "area": "大安區",
+      "metric": "totalHouseholds",
+      "raw": "130090",
+      "value": 130090,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 5
+    },
+    {
+      "id": "2026-10:中山區:connectionRate",
+      "period": "2026-10",
+      "area": "中山區",
+      "metric": "connectionRate",
+      "raw": "87.97",
+      "value": 87.97,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 6
+    },
+    {
+      "id": "2026-10:中山區:publicConnections",
+      "period": "2026-10",
+      "area": "中山區",
+      "metric": "publicConnections",
+      "raw": "122439",
+      "value": 122439,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 6
+    },
+    {
+      "id": "2026-10:中山區:privateSewerConnections",
+      "period": "2026-10",
+      "area": "中山區",
+      "metric": "privateSewerConnections",
+      "raw": "30",
+      "value": 30,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 6
+    },
+    {
+      "id": "2026-10:中山區:onsiteTreatmentHouseholds",
+      "period": "2026-10",
+      "area": "中山區",
+      "metric": "onsiteTreatmentHouseholds",
+      "raw": "426",
+      "value": 426,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 6
+    },
+    {
+      "id": "2026-10:中山區:totalConnections",
+      "period": "2026-10",
+      "area": "中山區",
+      "metric": "totalConnections",
+      "raw": "122895",
+      "value": 122895,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 6
+    },
+    {
+      "id": "2026-10:中山區:totalHouseholds",
+      "period": "2026-10",
+      "area": "中山區",
+      "metric": "totalHouseholds",
+      "raw": "139184",
+      "value": 139184,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 6
+    },
+    {
+      "id": "2026-10:中正區:connectionRate",
+      "period": "2026-10",
+      "area": "中正區",
+      "metric": "connectionRate",
+      "raw": "79.08",
+      "value": 79.08,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 7
+    },
+    {
+      "id": "2026-10:中正區:publicConnections",
+      "period": "2026-10",
+      "area": "中正區",
+      "metric": "publicConnections",
+      "raw": "58819",
+      "value": 58819,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 7
+    },
+    {
+      "id": "2026-10:中正區:privateSewerConnections",
+      "period": "2026-10",
+      "area": "中正區",
+      "metric": "privateSewerConnections",
+      "raw": "48",
+      "value": 48,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 7
+    },
+    {
+      "id": "2026-10:中正區:onsiteTreatmentHouseholds",
+      "period": "2026-10",
+      "area": "中正區",
+      "metric": "onsiteTreatmentHouseholds",
+      "raw": "394",
+      "value": 394,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 7
+    },
+    {
+      "id": "2026-10:中正區:totalConnections",
+      "period": "2026-10",
+      "area": "中正區",
+      "metric": "totalConnections",
+      "raw": "59261",
+      "value": 59261,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 7
+    },
+    {
+      "id": "2026-10:中正區:totalHouseholds",
+      "period": "2026-10",
+      "area": "中正區",
+      "metric": "totalHouseholds",
+      "raw": "74376",
+      "value": 74376,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 7
+    },
+    {
+      "id": "2026-10:大同區:connectionRate",
+      "period": "2026-10",
+      "area": "大同區",
+      "metric": "connectionRate",
+      "raw": "79.44",
+      "value": 79.44,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 8
+    },
+    {
+      "id": "2026-10:大同區:publicConnections",
+      "period": "2026-10",
+      "area": "大同區",
+      "metric": "publicConnections",
+      "raw": "48946",
+      "value": 48946,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 8
+    },
+    {
+      "id": "2026-10:大同區:privateSewerConnections",
+      "period": "2026-10",
+      "area": "大同區",
+      "metric": "privateSewerConnections",
+      "raw": "0",
+      "value": 0,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 8
+    },
+    {
+      "id": "2026-10:大同區:onsiteTreatmentHouseholds",
+      "period": "2026-10",
+      "area": "大同區",
+      "metric": "onsiteTreatmentHouseholds",
+      "raw": "230",
+      "value": 230,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 8
+    },
+    {
+      "id": "2026-10:大同區:totalConnections",
+      "period": "2026-10",
+      "area": "大同區",
+      "metric": "totalConnections",
+      "raw": "49176",
+      "value": 49176,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 8
+    },
+    {
+      "id": "2026-10:大同區:totalHouseholds",
+      "period": "2026-10",
+      "area": "大同區",
+      "metric": "totalHouseholds",
+      "raw": "61612",
+      "value": 61612,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 8
+    },
+    {
+      "id": "2026-10:萬華區:connectionRate",
+      "period": "2026-10",
+      "area": "萬華區",
+      "metric": "connectionRate",
+      "raw": "82.39",
+      "value": 82.39,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 9
+    },
+    {
+      "id": "2026-10:萬華區:publicConnections",
+      "period": "2026-10",
+      "area": "萬華區",
+      "metric": "publicConnections",
+      "raw": "71897",
+      "value": 71897,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 9
+    },
+    {
+      "id": "2026-10:萬華區:privateSewerConnections",
+      "period": "2026-10",
+      "area": "萬華區",
+      "metric": "privateSewerConnections",
+      "raw": "0",
+      "value": 0,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 9
+    },
+    {
+      "id": "2026-10:萬華區:onsiteTreatmentHouseholds",
+      "period": "2026-10",
+      "area": "萬華區",
+      "metric": "onsiteTreatmentHouseholds",
+      "raw": "426",
+      "value": 426,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 9
+    },
+    {
+      "id": "2026-10:萬華區:totalConnections",
+      "period": "2026-10",
+      "area": "萬華區",
+      "metric": "totalConnections",
+      "raw": "72323",
+      "value": 72323,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 9
+    },
+    {
+      "id": "2026-10:萬華區:totalHouseholds",
+      "period": "2026-10",
+      "area": "萬華區",
+      "metric": "totalHouseholds",
+      "raw": "87268",
+      "value": 87268,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 9
+    },
+    {
+      "id": "2026-10:文山區:connectionRate",
+      "period": "2026-10",
+      "area": "文山區",
+      "metric": "connectionRate",
+      "raw": "85.57",
+      "value": 85.57,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 10
+    },
+    {
+      "id": "2026-10:文山區:publicConnections",
+      "period": "2026-10",
+      "area": "文山區",
+      "metric": "publicConnections",
+      "raw": "90969",
+      "value": 90969,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 10
+    },
+    {
+      "id": "2026-10:文山區:privateSewerConnections",
+      "period": "2026-10",
+      "area": "文山區",
+      "metric": "privateSewerConnections",
+      "raw": "159",
+      "value": 159,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 10
+    },
+    {
+      "id": "2026-10:文山區:onsiteTreatmentHouseholds",
+      "period": "2026-10",
+      "area": "文山區",
+      "metric": "onsiteTreatmentHouseholds",
+      "raw": "674",
+      "value": 674,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 10
+    },
+    {
+      "id": "2026-10:文山區:totalConnections",
+      "period": "2026-10",
+      "area": "文山區",
+      "metric": "totalConnections",
+      "raw": "91802",
+      "value": 91802,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 10
+    },
+    {
+      "id": "2026-10:文山區:totalHouseholds",
+      "period": "2026-10",
+      "area": "文山區",
+      "metric": "totalHouseholds",
+      "raw": "106311",
+      "value": 106311,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 10
+    },
+    {
+      "id": "2026-10:南港區:connectionRate",
+      "period": "2026-10",
+      "area": "南港區",
+      "metric": "connectionRate",
+      "raw": "85.91",
+      "value": 85.91,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 11
+    },
+    {
+      "id": "2026-10:南港區:publicConnections",
+      "period": "2026-10",
+      "area": "南港區",
+      "metric": "publicConnections",
+      "raw": "45265",
+      "value": 45265,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 11
+    },
+    {
+      "id": "2026-10:南港區:privateSewerConnections",
+      "period": "2026-10",
+      "area": "南港區",
+      "metric": "privateSewerConnections",
+      "raw": "0",
+      "value": 0,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 11
+    },
+    {
+      "id": "2026-10:南港區:onsiteTreatmentHouseholds",
+      "period": "2026-10",
+      "area": "南港區",
+      "metric": "onsiteTreatmentHouseholds",
+      "raw": "233",
+      "value": 233,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 11
+    },
+    {
+      "id": "2026-10:南港區:totalConnections",
+      "period": "2026-10",
+      "area": "南港區",
+      "metric": "totalConnections",
+      "raw": "45498",
+      "value": 45498,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 11
+    },
+    {
+      "id": "2026-10:南港區:totalHouseholds",
+      "period": "2026-10",
+      "area": "南港區",
+      "metric": "totalHouseholds",
+      "raw": "52689",
+      "value": 52689,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 11
+    },
+    {
+      "id": "2026-10:內湖區:connectionRate",
+      "period": "2026-10",
+      "area": "內湖區",
+      "metric": "connectionRate",
+      "raw": "85.11",
+      "value": 85.11,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 12
+    },
+    {
+      "id": "2026-10:內湖區:publicConnections",
+      "period": "2026-10",
+      "area": "內湖區",
+      "metric": "publicConnections",
+      "raw": "100298",
+      "value": 100298,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 12
+    },
+    {
+      "id": "2026-10:內湖區:privateSewerConnections",
+      "period": "2026-10",
+      "area": "內湖區",
+      "metric": "privateSewerConnections",
+      "raw": "215",
+      "value": 215,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 12
+    },
+    {
+      "id": "2026-10:內湖區:onsiteTreatmentHouseholds",
+      "period": "2026-10",
+      "area": "內湖區",
+      "metric": "onsiteTreatmentHouseholds",
+      "raw": "1334",
+      "value": 1334,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 12
+    },
+    {
+      "id": "2026-10:內湖區:totalConnections",
+      "period": "2026-10",
+      "area": "內湖區",
+      "metric": "totalConnections",
+      "raw": "101847",
+      "value": 101847,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 12
+    },
+    {
+      "id": "2026-10:內湖區:totalHouseholds",
+      "period": "2026-10",
+      "area": "內湖區",
+      "metric": "totalHouseholds",
+      "raw": "117850",
+      "value": 117850,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 12
+    },
+    {
+      "id": "2026-10:士林區:connectionRate",
+      "period": "2026-10",
+      "area": "士林區",
+      "metric": "connectionRate",
+      "raw": "79.08",
+      "value": 79.08,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 13
+    },
+    {
+      "id": "2026-10:士林區:publicConnections",
+      "period": "2026-10",
+      "area": "士林區",
+      "metric": "publicConnections",
+      "raw": "86396",
+      "value": 86396,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 13
+    },
+    {
+      "id": "2026-10:士林區:privateSewerConnections",
+      "period": "2026-10",
+      "area": "士林區",
+      "metric": "privateSewerConnections",
+      "raw": "74",
+      "value": 74,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 13
+    },
+    {
+      "id": "2026-10:士林區:onsiteTreatmentHouseholds",
+      "period": "2026-10",
+      "area": "士林區",
+      "metric": "onsiteTreatmentHouseholds",
+      "raw": "959",
+      "value": 959,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 13
+    },
+    {
+      "id": "2026-10:士林區:totalConnections",
+      "period": "2026-10",
+      "area": "士林區",
+      "metric": "totalConnections",
+      "raw": "87429",
+      "value": 87429,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 13
+    },
+    {
+      "id": "2026-10:士林區:totalHouseholds",
+      "period": "2026-10",
+      "area": "士林區",
+      "metric": "totalHouseholds",
+      "raw": "109257",
+      "value": 109257,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 13
+    },
+    {
+      "id": "2026-10:北投區:connectionRate",
+      "period": "2026-10",
+      "area": "北投區",
+      "metric": "connectionRate",
+      "raw": "71.65",
+      "value": 71.65,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 14
+    },
+    {
+      "id": "2026-10:北投區:publicConnections",
+      "period": "2026-10",
+      "area": "北投區",
+      "metric": "publicConnections",
+      "raw": "70656",
+      "value": 70656,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 14
+    },
+    {
+      "id": "2026-10:北投區:privateSewerConnections",
+      "period": "2026-10",
+      "area": "北投區",
+      "metric": "privateSewerConnections",
+      "raw": "13",
+      "value": 13,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 14
+    },
+    {
+      "id": "2026-10:北投區:onsiteTreatmentHouseholds",
+      "period": "2026-10",
+      "area": "北投區",
+      "metric": "onsiteTreatmentHouseholds",
+      "raw": "1256",
+      "value": 1256,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 14
+    },
+    {
+      "id": "2026-10:北投區:totalConnections",
+      "period": "2026-10",
+      "area": "北投區",
+      "metric": "totalConnections",
+      "raw": "71925",
+      "value": 71925,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 14
+    },
+    {
+      "id": "2026-10:北投區:totalHouseholds",
+      "period": "2026-10",
+      "area": "北投區",
+      "metric": "totalHouseholds",
+      "raw": "98617",
+      "value": 98617,
+      "qualifier": "exact",
+      "sourceFile": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+      "sourceRow": 14
+    }
+  ],
+  "coverage": {
+    "firstPeriod": "2026-10",
+    "lastPeriod": "2026-10"
+  },
+  "issues": [
+    "The current source contains a single monthly edition; catalogue coverage dates do not establish downloadable district history."
+  ]
+}

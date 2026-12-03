@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": {
+    "datasetId": "b84b1ca7-90ca-4f1a-a9a5-e706c04dcda2",
+    "title": "臺北市污水下水道用戶接管概況",
+    "pageUrl": "https://data.taipei/dataset/detail?id=b84b1ca7-90ca-4f1a-a9a5-e706c04dcda2",
+    "resourceUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=e307f280-2162-411a-9cb7-79df874ac606",
+    "file": "source-49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf.csv",
+    "sha256": "49f06394e131366b09c6ba77ad03feebe645ed30d2886782e811f41650f888bf",
+    "retrievedAt": "2026-12-03T00:35:57.271Z"
+  }
+}

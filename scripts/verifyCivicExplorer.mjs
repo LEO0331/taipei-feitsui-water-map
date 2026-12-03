@@ -7,7 +7,8 @@ import { gzipSync } from 'node:zlib';
 import { getNavigationCategories } from '../src/navigation.ts';
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || 'playwright');
-const output = 'docs/evidence/civic-explorer';
+const output = process.env.BROWSER_EVIDENCE_DIR || 'docs/evidence/civic-explorer';
+const moduleCount = getNavigationCategories('en').reduce((count, group) => count + group.tabs.length, 0);
 await mkdir(output, { recursive: true });
 const port = 4291, url = `http://127.0.0.1:${port}/taipei-feitsui-water-map/`;
 const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', 'preview', '--host', '127.0.0.1', '--port', String(port), '--strictPort'], { env: { ...process.env, GITHUB_PAGES: 'true' }, stdio: 'ignore', windowsHide: true });
@@ -30,7 +31,11 @@ try {
   const context=await contextFor();const page=await context.newPage();const requests=[];
   page.on('request',r=>requests.push(r.url()));page.on('pageerror',e=>errors.push(e.message));
   page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
-  const start=Date.now();await page.goto(url+hash,{waitUntil:'networkidle'});const elapsedMs=Date.now()-start;
+  const start=Date.now();await page.goto(url+hash,{waitUntil:'networkidle'});
+  // The source-quality request follows legacy snapshot admission. Include it in
+  // cold dashboard loading before measuring whether Explorer initiates requests.
+  if(!hash)await page.locator('[data-feitsui-source="waterQuality"]').waitFor();
+  const elapsedMs=Date.now()-start;
   const initialData=requests.filter(u=>u.includes('/data/'));const initialJs=requests.filter(u=>u.endsWith('.js'));
   await check(`cold ${hash || 'default'} lazy loading`,async()=>{
    assert.ok(!initialJs.some(u=>u.includes('CivicExplorer')));
@@ -43,7 +48,7 @@ try {
   await entry(page).focus();await page.keyboard.press('Enter');await page.locator('.data-explorer h1').waitFor();
   await check(`Explorer ${hash || 'default'} adds zero JSON requests`,async()=>{
    await page.waitForLoadState('networkidle');assert.equal(requests.filter(u=>u.includes('/data/')).length,initialData.length);
-   assert.equal(await page.locator('.explore-hub').count(),5);assert.equal(await page.locator('[data-module]').count(),21);
+   assert.equal(await page.locator('.explore-hub').count(),5);assert.equal(await page.locator('[data-module]').count(),moduleCount);
    assert.equal(await page.locator('.data-explorer h1').evaluate(el=>document.activeElement===el),true);
   });
   await back(page).click();
@@ -68,7 +73,7 @@ try {
   await page.goto(url+'#preparedness',{waitUntil:'networkidle'});await entry(page).click();await page.locator('.data-explorer h1').waitFor();
   const prefix=`${language}/${width}`;
   await check(`${prefix} responsive complete catalogue and touch targets`,async()=>{
-   assert.equal(await page.locator('[data-module]').count(),21);
+   assert.equal(await page.locator('[data-module]').count(),moduleCount);
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
    assert.deepEqual(await page.locator('.data-explorer button').evaluateAll(els=>els.filter(el=>{const r=el.getBoundingClientRect();return r.width<43.9||r.height<43.9}).map(el=>el.textContent)),[]);
   });
@@ -84,9 +89,9 @@ try {
   const search=page.locator('.explore-controls input');await search.fill(language==='zh'?'Heavy-Rain':'河川監測');
   await check(`${prefix} bilingual keyword search`,async()=>assert.equal(await page.locator('[data-module]').getAttribute('data-module'),language==='zh'?'preparednessDecision':'riverWaterPolicy'));
   await search.fill('unmatchable-module-987');await page.locator('.explore-empty button').click();await page.waitForFunction(()=>document.activeElement?.getAttribute('type')==='search');
-  await check(`${prefix} empty reset restores search focus`,async()=>{assert.equal(await search.evaluate(el=>document.activeElement===el),true);assert.equal(await page.locator('[data-module]').count(),21);});
+  await check(`${prefix} empty reset restores search focus`,async()=>{assert.equal(await search.evaluate(el=>document.activeElement===el),true);assert.equal(await page.locator('[data-module]').count(),moduleCount);});
   await page.locator('.explore-hub').first().click();await page.locator('.explore-view button').nth(1).click();await page.locator('.explore-status button').click();await page.waitForFunction(()=>document.activeElement?.matches('.explore-results h2'));
-  await check(`${prefix} HTML list fallback`,async()=>{assert.equal(await hubs.count(),0);assert.equal(await page.locator('.explore-result-group li').count(),21);});
+  await check(`${prefix} HTML list fallback`,async()=>{assert.equal(await hubs.count(),0);assert.equal(await page.locator('.explore-result-group li').count(),moduleCount);});
   await context.close();
  }
  const context=await contextFor();const page=await context.newPage();page.on('pageerror',e=>errors.push(e.message));
@@ -108,8 +113,8 @@ try {
  const failureContext=await contextFor();const failurePage=await failureContext.newPage();
  await failurePage.route('**/CivicExplorer-*.js',route=>route.abort());
  await failurePage.goto(url+'#river-policy',{waitUntil:'networkidle'});await entry(failurePage).click();
- await check('optional chunk failure retains all 21 native module buttons and return',async()=>{
-  await failurePage.getByRole('heading',{name:'Topic list'}).waitFor();await failurePage.waitForFunction(()=>document.activeElement?.textContent==='Topic list');assert.equal(await failurePage.locator('main li button').count(),21);await back(failurePage).click();assert.ok(await entry(failurePage).isVisible());
+ await check('optional chunk failure retains all native module buttons and return',async()=>{
+  await failurePage.getByRole('heading',{name:'Topic list'}).waitFor();await failurePage.waitForFunction(()=>document.activeElement?.textContent==='Topic list');assert.equal(await failurePage.locator('main li button').count(),moduleCount);await back(failurePage).click();assert.ok(await entry(failurePage).isVisible());
  });
  await entry(failurePage).click();
  await check('reopening cached chunk failure restores fallback focus',async()=>{await failurePage.waitForFunction(()=>document.activeElement?.textContent==='Topic list');await back(failurePage).click();});

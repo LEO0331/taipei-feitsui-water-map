@@ -1,0 +1,162 @@
+
+> taipei-feitsui-water-map@0.1.0 test
+> npm run test:unit && tsc --noEmit
+
+
+> taipei-feitsui-water-map@0.1.0 test:unit
+> node --import tsx --test tests/*.test.ts
+
+✔ butterfly ecology date parser rejects zero and invalid survey dates (1.1228ms)
+✔ water worker activation expires only its own historical caches on shared Pages origin (9.4514ms)
+✔ CTSI ROC year parser converts annual ROC years (1.9411ms)
+✔ CTSI parser preserves decimals and warns on out-of-range values (0.3974ms)
+✔ CTSI category helpers classify source indicators and numeric bands (0.2366ms)
+✔ CTSI trend and summary values are generated from records (0.9304ms)
+✔ all five original categories retain every existing module target and bilingual label (2.9333ms)
+✔ Chinese and English search works for every module in either display language (12.7374ms)
+✔ selection scopes keyword search, preserves order and never mutates the host catalogue (0.6873ms)
+✔ new static modules support direct entry without changing existing policy routes (0.218ms)
+✔ clear-water period parser converts ROC filename and resource coverage (9.4765ms)
+✔ clear-water numeric and standard parsers preserve missing values (1.1412ms)
+✔ clear-water comparison handles upper bounds and ranges without safety claims (0.3114ms)
+✔ clear-water test item parser creates stable keys and categories (1.401ms)
+✔ clear-water detection status preserves source-reported zero (0.2758ms)
+✔ spreadsheet export preserves signed measurements and raw qualifiers (1.6104ms)
+✔ spreadsheet export forces formula-like strings to text and escapes cell boundaries (0.4012ms)
+✔ Feitsui discovery binds resource object, catalogue path and monthly title without arbitrary UUID scanning (7.8039ms)
+hydromet: 1 admitted/retained resources; 0 downloaded; 1 failed.
+✔ failed Feitsui forced refresh preserves the previous accepted source bytes and metadata entry (238.2223ms)
+✔ water conversion uses official indexed period and excludes an alternate CSV copy without changing either raw source (554.9042ms)
+✔ Feitsui monthly admission permits entirely empty padding, keeps qualifiers and rejects undated measurements (0.6752ms)
+✔ operation conversion corrects obsolete source labels from catalogue evidence and excludes inconsistent resources as a whole (388.5655ms)
+✔ Feitsui monthly admission rejects duplicate dates, period mismatch, impossible dates and truncated responses (0.4472ms)
+✔ groundwater quantities preserve censoring, missingness, source strings and actual zero (2.6265ms)
+Converted groundwater: 768 indicator records; observed 2023-Q1–2026-Q3.
+✔ accepted groundwater editions retain quarter grain and empty published quarters without inflating observed coverage (79.2863ms)
+Converted leakage: 20 annual records; observed 2006–2025.
+✔ official leakage uses actual ROC years through 2025 and rejects invalid rates, duplicate years and markup (4.5435ms)
+✔ failed leakage refresh and hash mismatch retain accepted sources and public snapshot (85.2271ms)
+✔ parseHydrometDate accepts ROC and Gregorian slash dates (1.2938ms)
+✔ parseHydrometValue preserves raw missing and numeric values (0.8827ms)
+✔ aggregateHydrometMonthlySummary totals and averages daily records (0.7221ms)
+✔ getDominantWindDirection returns null when all directions are missing (0.1602ms)
+✔ joinWaterQualityAndHydrometByPeriod returns only shared periods (0.3107ms)
+Reused 1 local Carlson trophic state index CSV file(s).
+Fetched Carlson trophic state index CSV: 臺北翡翠水庫卡爾森優養指數.csv
+Reused 1 local business KPI CSV file(s).
+Fetched business KPI CSV: 臺北自來水事業處業務關鍵數據.csv
+Reused 1 local clear-water CSV file(s).
+Fetched clear-water quality CSV: 臺北自來水事業處各淨水場清水水質.csv
+✔ manual refresh retains accepted data on bad responses and publishes validated original bytes (437.1097ms)
+✔ offline hashed modules tolerate Origin variance without relaxing data or cross-origin cache matching (47.2822ms)
+✔ parseOperationValue preserves raw comma-formatted values (1.986ms)
+✔ parseOperationDate accepts ROC dates and resource-title fallback months (0.8354ms)
+✔ aggregateOperationMonthlySummary totals flows and bounds water level (0.9434ms)
+✔ buildOperationYearlySummary combines every available month without assuming a fixed range (11.0145ms)
+✔ joinMonitoringDataByPeriod joins water with hydromet or operation context (0.4022ms)
+✔ park water-safety classifier detects common facility types (1.1701ms)
+✔ park water-safety parser derives district and conservative park names (0.3961ms)
+✔ park water-safety coordinates convert TWD97 and accept WGS84-like values (1.3619ms)
+✔ PWA refreshes a versioned decision snapshot at the Pages base and retains known-good offline data (43.226ms)
+✔ tiers use independent gaps and official context, never inventory quantity (5.9633ms)
+✔ missing source collapses multiple missing attributes into one failure and insufficient evidence (0.6737ms)
+✔ zero source records represent a coverage question rather than unprotected geography (0.7847ms)
+✔ ranking stable IDs and capacities 5, 10, custom, unlimited and eligible limits (1.6878ms)
+✔ balanced scenario round-robins districts while keeping exact population fixed (1.2441ms)
+✔ stale and permissive filters explicitly change evidence scope and never mutate inputs (1.9736ms)
+✔ mode A survives unavailable flood input; mode B and flood scenario explain unavailable evidence (1.2782ms)
+✔ historical counts never raise priority on their own and out-of-scope records contribute nothing (3.2041ms)
+✔ explicit source age breaks otherwise equal ties and unknown date remains unknown (0.7448ms)
+✔ ranking compares tier, independent questions, verified source types and version uncertainty before age and stable ID (0.6125ms)
+✔ official flood scenario uses only validated eligible reference inputs, never nearby asset presence (0.7587ms)
+✔ briefing and CSV preserve provenance/configuration/limitations and whitelist fields against private-data leakage (6.6113ms)
+✔ runtime snapshot boundary rejects malformed schema, duplicate source identity and invented coordinates (1.1378ms)
+✔ KML polygon and MultiGeometry are parsed with source attributes and original precision (4.9451ms)
+✔ Invalid/self-intersecting, missing, out-of-bounds and unclosed geometry fail closed (0.4259ms)
+✔ Duplicate geometry identity ignores ring start and orientation (0.3527ms)
+✔ TWD97 conversion, district and event date validation are explicit (3.5666ms)
+✔ Snapshot reproduces exactly, selects a single machinery edition, aggregates dates without unique-event claims and minimizes contact data (432.0432ms)
+✔ Bad source bytes and unsupported/mixed editions preserve the previous-good public snapshot (164.8623ms)
+✔ Missing official KMLs leave Mode A inventory intact and explicitly disable Mode B (26.8543ms)
+✔ Facility duplicate IDs are audited, while missing dates/coordinates and unknown districts remain explicit gaps (98.3073ms)
+✔ operation cards and exports preserve significant integer zeros (1.9181ms)
+✔ numeric formatting trims only fractional padding and retains missing values (1.2315ms)
+✔ pumping station parser treats YYYYMMDD as a Gregorian establishment date (1.7251ms)
+✔ pumping station parser derives management district numbers only from clear labels (0.4254ms)
+✔ TWD97 pumping station coordinates convert into Taipei bounds (6.0869ms)
+✔ sedimentation survey parser handles ROC/Gregorian ranges and source formatting (2.5835ms)
+✔ published rows are separated from observations, current-month empties and future placeholders (537.7362ms)
+✔ source cutoff is data-driven and never hardcodes November as missing (0.3597ms)
+✔ censoring and missingness retain raw qualifiers without imputation (0.1178ms)
+✔ all duplicate station-period source rows are excluded, never last-row-wins (0.2525ms)
+✔ unknown source station cannot be silently merged by its name or river (0.3356ms)
+✔ RPI official point goldens preserve table boundaries and precision gaps (0.1567ms)
+✔ four exact values are potential inputs only; censored/missing fields never admit RPI (0.5537ms)
+✔ strict longitudinal comparisons stay gated; limited pairs have exact lineage and no censored values (2.3981ms)
+✔ snapshot validation handles malformed/null input without throwing (103.4658ms)
+✔ snapshot validation rejects forged units, station, counts and comparison lineage (416.4849ms)
+✔ immutable exact-byte hashes reproduce and reject changed bytes or hostile pointer paths (494.3169ms)
+✔ failed source rebuild preserves the last accepted snapshot pointer (57.2084ms)
+✔ policy tiers reflect source questions, distinguish future placeholders, and retain raw lineage (2.8182ms)
+✔ duplicate station-period rows become one primary question while same labels across rivers remain distinct (0.3254ms)
+✔ current-period published blank rows remain pending rather than historical missing or overdue (0.1762ms)
+✔ evidence-first and balanced strategies use identical eligible population with tier precedence (0.95ms)
+✔ equal candidate counts do not conceal changed eligible population identities (0.3559ms)
+✔ all capacities and shuffled input reproduce actual selected IDs and do not mutate candidates (1.6828ms)
+✔ filters change documented scope, qualify individual indicator cells, and do not impute censored results (0.5523ms)
+✔ Mode B strict gate remains closed when physical station continuity is unverified; limited pairs labeled (1.7817ms)
+✔ Mode C remains unavailable for every capacity and cannot fabricate eligible conclusions (0.2905ms)
+✔ safe briefing exports include source lineage, eligibility, configuration and valid empty output (47.0957ms)
+✔ accepted annual sources audit original bytes and preserve current/historical editions (69.8216ms)
+✔ source admission rejects tampered identities, editions, bytes, schemas and encodings (85.6043ms)
+Offline audit only. Network refresh requires --refresh; acceptance also requires --accept.
+Validated staged edition: D:\Practice\taipei-feitsui-water-map\.river-policy-source-hwEai3\data\raw\river-water-policy\staged-111a105eaf1a21d14cefbbae71e04fdbbe2da5878b5cfebdbd6a62f80e4b5935.json
+Accepted manifest unchanged. Inspect staged files, then run --accept=111a105eaf1a21d14cefbbae71e04fdbbe2da5878b5cfebdbd6a62f80e4b5935 to accept these exact validated bytes offline.
+✔ successful refresh only stages source-governed bytes until exact offline acceptance (192.984ms)
+✔ CSV admission requires official units, valid months and complete schema (5.932ms)
+✔ exact offline staged acceptance rejects corruption and failed refresh preserves accepted bytes (78.7764ms)
+✔ river parser preserves detection limits and missing states (1.9257ms)
+✔ river parser accepts scientific notation and infers ROC year (0.2948ms)
+✔ runtime distribution retains exact installed license texts including Hippocratic and copied MIT notices (531.0062ms)
+✔ sedimentation basin coordinates convert from TWD97 into Taipei bounds (2.2601ms)
+✔ sedimentation basin parsers preserve zero area and normalize districts (1.1027ms)
+✔ sewer and wastewater parsers preserve source periods, zero and detection/missing qualifiers (2.3542ms)
+✔ sewer connection published rates and city/district rows remain independent original values (1.1751ms)
+✔ water-only statistics retain above-100 published treatment values and reject bad schemas/duplicate months (10.71ms)
+✔ accepted official sewer and water monthly snapshots reproduce actual source coverage without air metrics (35.8341ms)
+Sewer connections source retained offline; use --refresh for explicit network acquisition.
+Accepted sewage connections source dd5708c39bbf25a9649a05a1b0e12aa52ac79f7e8e0f11da3819b5fc4e8bef43.
+Wastewater statistics source retained offline; use --refresh for explicit network acquisition.
+Accepted wastewater statistics source 7901e63ab890e60af0190bdeaa3cce9c8f0064e70a84e70912a8b374ccd85078.
+✔ failed CSV refresh never replaces accepted bytes or admission metadata (65.9904ms)
+✔ tampered accepted sewer bytes fail conversion without replacing previous public snapshot (14.5404ms)
+Converted 78 sewer connection values (2026-10 to 2026-10).
+Converted 1730 wastewater/river monthly values (1998-01 to 2026-10).
+✔ metadata-only provenance corruption fails both conversions before replacing previous snapshots (113.5665ms)
+✔ public machinery downloads publish only the expected site fields (13.9354ms)
+✔ worker refreshes both machinery caches without adding URLs to its precache (31.7581ms)
+✔ business KPI ROC month parser accepts compact and slash formats (1.3541ms)
+✔ business KPI numeric parser preserves commas, negatives, and missing values (0.9806ms)
+✔ business KPI derived metrics compute only from source values (0.4801ms)
+✔ business KPI change and rolling metrics require comparison periods (22.8482ms)
+✔ support date parser accepts Gregorian and ROC month formats (2.0388ms)
+✔ support volume parser preserves missing values (0.3814ms)
+✔ support metrics derive shares and rolling totals only with complete 12 months (11.8856ms)
+✔ water expansion validates source lineage and rejects malformed, unsafe or censored numeric snapshots (2.5127ms)
+✔ filters retain qualifiers and exact zero without mixing areas, metrics or year scopes (14.1332ms)
+✔ trend series retains exact zero and inserts gaps for missing, censored and absent quarters (0.737ms)
+✔ duplicate observations are excluded from trends instead of being averaged or selected (0.215ms)
+✔ CSV preserves raw qualifiers and hashes with safe spreadsheet cells; city totals stay identifiable (1.2835ms)
+✔ parseWaterQualityValue preserves qualifiers and numeric thresholds (1.6317ms)
+✔ parseRocYearMonthFromFilename converts ROC dates (0.4112ms)
+✔ filterRecords matches Chinese group and parameter labels (0.4892ms)
+✔ buildWaterQualitySummary excludes summary rows from latest station count (0.6194ms)
+✔ aggregateStationComparison excludes summary rows (0.2937ms)
+ℹ tests 128
+ℹ suites 0
+ℹ pass 128
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2970.5191

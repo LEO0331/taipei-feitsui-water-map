@@ -111,24 +111,24 @@
   },
   {
     "year": 2025,
-    "monthCount": 12,
-    "dayCount": 368,
-    "avgWaterLevelM": 162.74249650612933,
-    "avgEffectiveStorageMillionM3": 306.66312340818047,
-    "totalCatchmentRainfallMm": 3814.7000000000003,
-    "totalReservoirInflowM3": 957992000,
-    "totalReservoirOutflowM3": 954810000,
-    "totalInflowMinusOutflowM3": 3182000
+    "monthCount": 11,
+    "dayCount": 337,
+    "avgWaterLevelM": 162.36164125122193,
+    "avgEffectiveStorageMillionM3": 303.434906060606,
+    "totalCatchmentRainfallMm": 3564.5000000000005,
+    "totalReservoirInflowM3": 886420264,
+    "totalReservoirOutflowM3": 887055264,
+    "totalInflowMinusOutflowM3": -635000
   },
   {
     "year": 2026,
-    "monthCount": 4,
-    "dayCount": 121,
-    "avgWaterLevelM": 166.72919820468508,
-    "avgEffectiveStorageMillionM3": 340.31330159130187,
-    "totalCatchmentRainfallMm": 627.0999999999999,
-    "totalReservoirInflowM3": 181220780,
-    "totalReservoirOutflowM3": 212376780,
-    "totalInflowMinusOutflowM3": -31156000
+    "monthCount": 9,
+    "dayCount": 274,
+    "avgWaterLevelM": 163.0362638675542,
+    "avgEffectiveStorageMillionM3": 308.64948863287253,
+    "totalCatchmentRainfallMm": 2784.2,
+    "totalReservoirInflowM3": 726407807,
+    "totalReservoirOutflowM3": 764422596,
+    "totalInflowMinusOutflowM3": -38014789
   }
 ]

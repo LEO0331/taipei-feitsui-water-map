@@ -83,9 +83,11 @@ const CivicExplorer = lazy(() => import('./CivicExplorer'));
 
 const PreparednessDecisionPanel = lazy(() => import('./PreparednessDecisionPanel'));
 const RiverWaterPolicyDashboard = lazy(() => import('./RiverWaterPolicyDashboard'));
+const WaterExpansionPanel = lazy(() => import('./WaterExpansionPanel'));
 
-import { getNavigationCategories, type MonitoringTab } from './navigation';
+import { getNavigationCategories, isWaterExpansionTab, tabFromHash, type MonitoringTab } from './navigation';
 import { formatNumber } from './utils/presentation';
+import FeitsuiSourceNotice from './FeitsuiSourceNotice';
 type TableMode = 'waterRecords' | 'hydrometDaily' | 'operationDaily' | 'waterSummary' | 'hydrometSummary' | 'operationSummary';
 type DayTypeFilter = 'all' | 'weekday' | 'weekend';
 
@@ -1240,7 +1242,8 @@ export default function App() {
   const [dragonflyRecords, setDragonflyRecords] = useState<DragonflyObservation[]>([]); const [dragonflySummary, setDragonflySummary] = useState<DragonflySummary | null>(null);
   const [loadError, setLoadError] = useState('');
   const [selectedStation, setSelectedStation] = useState('');
-  const [activeTab, setActiveTab] = useState<MonitoringTab>(() => location.hash === '#river-policy' ? 'riverWaterPolicy' : location.hash === '#preparedness' ? 'preparednessDecision' : 'waterQuality');
+  const [activeTab, setActiveTab] = useState<MonitoringTab>(() => tabFromHash(location.hash));
+  const independentDataTab = activeTab === 'preparednessDecision' || activeTab === 'riverWaterPolicy' || isWaterExpansionTab(activeTab);
   const [hydrometParameter, setHydrometParameter] = useState<HydrometParameterKey>('avgTemperatureC');
   const [hydrometDayType, setHydrometDayType] = useState<DayTypeFilter>('all');
   const [hydrometStartDate, setHydrometStartDate] = useState('');
@@ -1273,7 +1276,7 @@ export default function App() {
   });
 
   useEffect(() => {
-    if (activeTab === 'preparednessDecision' || activeTab === 'riverWaterPolicy' || summary) return;
+    if (independentDataTab || summary) return;
     const fetchJson = async <T,>(fileName: string): Promise<T> => {
       const response = await fetch(dataUrl(fileName));
       if (!response.ok) throw new Error(`Failed to load ${fileName}: ${response.status}`);
@@ -1348,7 +1351,7 @@ export default function App() {
     }).catch((error: unknown) => {
       setLoadError(error instanceof Error ? error.message : 'Failed to load water-quality data.');
     });
-  }, [activeTab === 'preparednessDecision' || activeTab === 'riverWaterPolicy']);
+  }, [independentDataTab]);
 
   useEffect(() => {
     if (latestPeriod && !filters.period) setFilters((current) => ({ ...current, period: latestPeriod }));
@@ -1398,6 +1401,10 @@ export default function App() {
 
   const explorerAction = <button ref={exploreEntry} type="button" className="explorer-entry" onClick={() => setExploring(true)}><span aria-hidden="true">⬡</span> {text(language, '探索主題', 'Explore Topics')}</button>;
   const dashboard = (() => {
+  if (isWaterExpansionTab(activeTab)) {
+    return <main><header className="app-header"><div><p className="eyebrow">{text(language, '臺北市公開資料', 'Taipei Open Data')}</p><h1>{text(language, '臺北水環境與水務服務', 'Taipei Water Environment & Services')}</h1></div><LanguageToggle language={language} setLanguage={setLanguage} /></header><MonitoringTabs activeTab={activeTab} setActiveTab={setActiveTab} language={language} explorerAction={explorerAction} /><Suspense fallback={<p role="status">{text(language, '載入模組…', 'Loading module…')}</p>}><WaterExpansionPanel key={activeTab} datasetKey={activeTab} language={language} /></Suspense><Footer language={language} /></main>;
+  }
+
   if (activeTab === 'riverWaterPolicy') {
     return <main className="river-policy-shell"><header className="app-header"><div><p className="eyebrow">GovTech · Policy 13</p><h1>{text(language, '臺北市河川水質監測與長期趨勢證據查核', 'Taipei River Monitoring & Longitudinal Evidence Review')}</h1></div><LanguageToggle language={language} setLanguage={setLanguage} /></header><MonitoringTabs activeTab={activeTab} setActiveTab={setActiveTab} language={language} explorerAction={explorerAction} /><Suspense fallback={<p role="status">{text(language, '載入模組…', 'Loading module…')}</p>}><RiverWaterPolicyDashboard language={language} /></Suspense><Footer language={language} /></main>;
   }
@@ -1440,6 +1447,8 @@ export default function App() {
           stations={stations}
         />
       )}
+
+      {(activeTab === 'waterQuality' || activeTab === 'hydromet' || activeTab === 'operation') && <FeitsuiSourceNotice key={activeTab} area={activeTab} language={language} />}
 
       {activeTab === 'waterQuality' && (
         <>

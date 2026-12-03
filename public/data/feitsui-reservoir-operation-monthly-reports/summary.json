@@ -1,11 +1,11 @@
 {
   "moduleKey": "feitsui_reservoir_operation_monthly_reports",
-  "recordCount": 3961,
+  "recordCount": 4083,
   "dateRange": {
     "start": "2015-07-01",
-    "end": "2026-04-30"
+    "end": "2026-10-31"
   },
-  "latestAvailableDate": "2026-04-30",
-  "monthCount": 130,
+  "latestAvailableDate": "2026-10-31",
+  "monthCount": 134,
   "yearCount": 12
 }

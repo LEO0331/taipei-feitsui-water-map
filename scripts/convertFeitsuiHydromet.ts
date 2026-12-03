@@ -86,15 +86,18 @@ async function main() {
 
   const records: HydrometDailyRecord[] = [];
   const issues: Array<{ file: string; message: string }> = [];
+  const sourceIndex = JSON.parse(await readFile(path.join(rawDir, 'resource-index.json'), 'utf8').catch(() => '{}')) as { resources?: Array<{file:string;title:string}>; errors?: Array<{id:string;title:string;error:string}> };
+  const admittedFiles = new Map((sourceIndex.resources ?? []).map(resource => [resource.file, resource.title]));
   for (const file of files) {
     if (!file.endsWith('.json') || ['manual-resources.json', 'resource-index.json'].includes(file)) continue;
+    if (admittedFiles.size && !admittedFiles.has(file)) continue;
     try {
       const json = JSON.parse(await readFile(path.join(rawDir, file), 'utf8')) as {
         resource?: { title?: string };
         result?: { results?: Array<Record<string, unknown>> };
       };
       for (const [index, row] of (json.result?.results ?? []).entries()) {
-        const record = rowToRecord(row, json.resource?.title ?? file, index);
+        const record = rowToRecord(row, admittedFiles.get(file) ?? json.resource?.title ?? file, index);
         if (record) records.push(record);
       }
     } catch (error) {
@@ -106,9 +109,12 @@ async function main() {
   const monthlySummary = aggregateHydrometMonthlySummary(records);
   const report = {
     generatedAt: new Date().toISOString(),
-    rawDirectory: rawDir,
+    rawDirectory: 'data/raw/feitsui-hydromet',
     recordCount: records.length,
     periods: monthlySummary.map((summary) => summary.period),
+    sourceExclusions: sourceIndex.errors ?? [],
+    incompletePeriods: monthlySummary.filter(summary => summary.dayCount < new Date(Date.UTC(summary.year, summary.month, 0)).getUTCDate()).map(summary => ({period:summary.period,dayCount:summary.dayCount,expectedDayCount:new Date(Date.UTC(summary.year, summary.month, 0)).getUTCDate()})),
+    sourcePolicy: 'Only admitted indexed resources are converted; rejected raw API evidence is retained separately under source-bytes. Entirely empty padding rows are omitted. No duplicate dates are inferred or corrected.',
     issues,
   };
 

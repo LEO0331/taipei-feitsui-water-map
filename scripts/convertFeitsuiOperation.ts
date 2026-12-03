@@ -11,6 +11,7 @@ import {
   parsePeriodFromTitle,
 } from '../src/utils/operation';
 import type { OperationDailyRecord, OperationParameterKey } from '../src/types/operation';
+import { validateFeitsuiRows } from './feitsuiResourceRefresh';
 
 const root = process.cwd();
 const rawDir = path.join(root, 'data/raw/feitsui-operation');
@@ -97,6 +98,7 @@ function rowToRecord(
 ): OperationDailyRecord | null {
   const rawDate = resolveDate(row);
   if (!rawDate.trim()) return null;
+  if (/^(日平均|平均|合計|總計)$/.test(rawDate.trim())) return null;
   const date = parseOperationDate(rawDate, fallbackPeriod ?? undefined);
   const parsedDate = new Date(`${date}T00:00:00Z`);
   const year = parsedDate.getUTCFullYear();
@@ -108,6 +110,7 @@ function rowToRecord(
       file: sourceResource,
       message: `Row date ${date} does not match resource period ${fallbackPeriod}.`,
     });
+    return null;
   }
 
   return enrichRecord({
@@ -149,15 +152,23 @@ async function main() {
 
   const records: OperationDailyRecord[] = [];
   const issues: Array<{ file: string; message: string }> = [];
+  const sourceExclusions: Array<{title:string;error:string}> = [];
+  const sourceIndex = JSON.parse(await readFile(path.join(rawDir, 'resource-index.json'), 'utf8').catch(() => '{}')) as { resources?: Array<{file:string;title:string}> };
+  const admittedFiles = new Map((sourceIndex.resources ?? []).map(resource => [resource.file, resource.title]));
   for (const file of files) {
     if (!file.endsWith('.json') || ['manual-resources.json', 'resource-index.json'].includes(file)) continue;
+    if (admittedFiles.size && !admittedFiles.has(file)) continue;
     try {
       const json = JSON.parse(await readFile(path.join(rawDir, file), 'utf8')) as {
         resource?: { title?: string };
         result?: { results?: Array<Record<string, unknown>> };
       };
-      const sourceResource = json.resource?.title ?? file;
+      const sourceResource = admittedFiles.get(file) ?? json.resource?.title ?? file;
       const fallbackPeriod = parsePeriodFromTitle(sourceResource);
+      if (fallbackPeriod) {
+        try { validateFeitsuiRows(json, 'operation', fallbackPeriod); }
+        catch (error) { sourceExclusions.push({title:sourceResource,error:String(error)}); continue; }
+      }
       for (const [index, row] of (json.result?.results ?? []).entries()) {
         const record = rowToRecord(row, sourceResource, fallbackPeriod, index, issues);
         if (record) records.push(record);
@@ -190,12 +201,15 @@ async function main() {
   const monthlySummary = aggregateOperationMonthlySummary(records);
   const report = {
     generatedAt: new Date().toISOString(),
-    rawDirectory: rawDir,
+    rawDirectory: 'data/raw/feitsui-operation',
     recordCount: records.length,
     periods: monthlySummary.map((summary) => summary.period),
+    sourceExclusions,
+    incompletePeriods: monthlySummary.filter(summary => summary.dayCount < new Date(Date.UTC(summary.year, summary.month, 0)).getUTCDate()).map(summary => ({period:summary.period,dayCount:summary.dayCount,expectedDayCount:new Date(Date.UTC(summary.year, summary.month, 0)).getUTCDate()})),
     notes: [
       'Reads API JSON resources and optional manually placed UTF-8-SIG or Big5/CP950-compatible CSV files.',
       'Water-level categories are neutral exploration bands only; they are not official thresholds or drought/flood determinations.',
+      'Official indexed resource titles override obsolete discovery labels. Out-of-resource-period dates are excluded without rewriting raw dates; non-daily summary rows are omitted.',
     ],
     issues,
   };

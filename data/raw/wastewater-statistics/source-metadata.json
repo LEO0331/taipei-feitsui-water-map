@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": {
+    "datasetId": "0ca1226a-14e3-428c-ba60-7064e66b0003",
+    "title": "臺北市環境保護按月別（僅水務指標）",
+    "pageUrl": "https://data.taipei/dataset/detail?id=0ca1226a-14e3-428c-ba60-7064e66b0003",
+    "resourceUrl": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=8701&kind=21&type=0&funid=a04003801&cycle=1&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1",
+    "file": "source-da74f1fd3b2d9212091f86724212cbe7996634eb3b72476de1b2045a15e528f0.csv",
+    "sha256": "da74f1fd3b2d9212091f86724212cbe7996634eb3b72476de1b2045a15e528f0",
+    "retrievedAt": "2026-12-03T00:35:58.002Z"
+  }
+}

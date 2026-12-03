@@ -1,0 +1,131 @@
+{
+  "base": "/taipei-feitsui-water-map/",
+  "scope": "Local Edge production UI, en/zh at 320/390/1440px, direct local-only data loading, filters, downloads, retry and offline. No official data requests.",
+  "checks": [
+    {
+      "name": "en/320/sewer-connections direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "en/320/wastewater-statistics direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "en/320/groundwater-quality direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "en/320/leakage-rates direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "en/390/sewer-connections direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "en/390/wastewater-statistics direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "en/390/groundwater-quality direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "en/390/leakage-rates direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "en/1440/sewer-connections direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "sewer-connections filtering, pagination, CSV and language state",
+      "pass": true
+    },
+    {
+      "name": "en/1440/wastewater-statistics direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "wastewater-statistics filtering, pagination, CSV and language state",
+      "pass": true
+    },
+    {
+      "name": "en/1440/groundwater-quality direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "groundwater-quality filtering, pagination, CSV and language state",
+      "pass": true
+    },
+    {
+      "name": "en/1440/leakage-rates direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "leakage-rates filtering, pagination, CSV and language state",
+      "pass": true
+    },
+    {
+      "name": "zh/320/sewer-connections direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "zh/320/wastewater-statistics direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "zh/320/groundwater-quality direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "zh/320/leakage-rates direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "zh/390/sewer-connections direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "zh/390/wastewater-statistics direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "zh/390/groundwater-quality direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "zh/390/leakage-rates direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "zh/1440/sewer-connections direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "zh/1440/wastewater-statistics direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "zh/1440/groundwater-quality direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "zh/1440/leakage-rates direct entry, scoped loading and containment",
+      "pass": true
+    },
+    {
+      "name": "failed snapshot is visible and retry succeeds",
+      "pass": true
+    },
+    {
+      "name": "previously unvisited new modules load offline",
+      "pass": true
+    },
+    {
+      "name": "no unexpected browser errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

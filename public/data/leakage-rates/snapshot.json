@@ -1,0 +1,268 @@
+{
+  "schemaVersion": "1.0.0",
+  "key": "leakage-rates",
+  "title": {
+    "zh": "臺北自來水事業處歷年漏水率",
+    "en": "Taipei Water Official Leakage Rates"
+  },
+  "description": {
+    "zh": "呈現臺北自來水事業處公布之年度漏水率，依原始年度與百分比保留。",
+    "en": "Explore the annual leakage percentages published by Taipei Water Department, retaining the original year and rate."
+  },
+  "notice": {
+    "zh": "本表為供水事業年度統計，涵蓋北水處服務區域，不是各行政區漏水估計、漏點位置或即時故障通報。官方漏水率與業務關鍵數據中配水量減計費水量的近似差額定義不同，不能互換或解釋為已驗證的節水成效。",
+    "en": "Annual utility statistics cover Taipei Water’s service area, not district leakage estimates, leak locations or live faults. Official leakage rates differ in definition from the approximate distributed-minus-billed volume in business KPIs; the measures are not interchangeable and do not establish intervention effects."
+  },
+  "publisher": "臺北自來水事業處",
+  "sources": [
+    {
+      "datasetId": "3712cb95-492a-480f-83b6-02e30f318868",
+      "title": "臺北自來水事業處歷年漏水率統計表",
+      "pageUrl": "https://data.taipei/dataset/detail?id=3712cb95-492a-480f-83b6-02e30f318868",
+      "resourceUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=4cc825c3-1a56-419a-89e2-cac3d25593c2",
+      "file": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sha256": "1a5088db3ba6e3b48404d593968f68c45a761e9a03393a5f6ac178311770fca0",
+      "retrievedAt": "2026-12-03T00:36:06.543Z",
+      "publishedAt": "2026-09-02"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "leakage-rate",
+      "label": {
+        "zh": "官方漏水率",
+        "en": "Official leakage rate"
+      },
+      "unit": "%"
+    }
+  ],
+  "records": [
+    {
+      "id": "2006:臺北自來水事業處:leakage-rate",
+      "period": "2006",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "25.77",
+      "value": 25.77,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 2
+    },
+    {
+      "id": "2007:臺北自來水事業處:leakage-rate",
+      "period": "2007",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "24.19",
+      "value": 24.19,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 3
+    },
+    {
+      "id": "2008:臺北自來水事業處:leakage-rate",
+      "period": "2008",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "23.61",
+      "value": 23.61,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 4
+    },
+    {
+      "id": "2009:臺北自來水事業處:leakage-rate",
+      "period": "2009",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "22.03",
+      "value": 22.03,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 5
+    },
+    {
+      "id": "2010:臺北自來水事業處:leakage-rate",
+      "period": "2010",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "21.6",
+      "value": 21.6,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 6
+    },
+    {
+      "id": "2011:臺北自來水事業處:leakage-rate",
+      "period": "2011",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "20.51",
+      "value": 20.51,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 7
+    },
+    {
+      "id": "2012:臺北自來水事業處:leakage-rate",
+      "period": "2012",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "19.1",
+      "value": 19.1,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 8
+    },
+    {
+      "id": "2013:臺北自來水事業處:leakage-rate",
+      "period": "2013",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "17.88",
+      "value": 17.88,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 9
+    },
+    {
+      "id": "2014:臺北自來水事業處:leakage-rate",
+      "period": "2014",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "16.71",
+      "value": 16.71,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 10
+    },
+    {
+      "id": "2015:臺北自來水事業處:leakage-rate",
+      "period": "2015",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "15.58",
+      "value": 15.58,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 11
+    },
+    {
+      "id": "2016:臺北自來水事業處:leakage-rate",
+      "period": "2016",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "14.95",
+      "value": 14.95,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 12
+    },
+    {
+      "id": "2017:臺北自來水事業處:leakage-rate",
+      "period": "2017",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "14.18",
+      "value": 14.18,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 13
+    },
+    {
+      "id": "2018:臺北自來水事業處:leakage-rate",
+      "period": "2018",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "13.52",
+      "value": 13.52,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 14
+    },
+    {
+      "id": "2019:臺北自來水事業處:leakage-rate",
+      "period": "2019",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "12.71",
+      "value": 12.71,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 15
+    },
+    {
+      "id": "2020:臺北自來水事業處:leakage-rate",
+      "period": "2020",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "11.9",
+      "value": 11.9,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 16
+    },
+    {
+      "id": "2021:臺北自來水事業處:leakage-rate",
+      "period": "2021",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "11.38",
+      "value": 11.38,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 17
+    },
+    {
+      "id": "2022:臺北自來水事業處:leakage-rate",
+      "period": "2022",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "11.2",
+      "value": 11.2,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 18
+    },
+    {
+      "id": "2023:臺北自來水事業處:leakage-rate",
+      "period": "2023",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "10.71",
+      "value": 10.71,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 19
+    },
+    {
+      "id": "2024:臺北自來水事業處:leakage-rate",
+      "period": "2024",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "10.27",
+      "value": 10.27,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 20
+    },
+    {
+      "id": "2025:臺北自來水事業處:leakage-rate",
+      "period": "2025",
+      "area": "臺北自來水事業處",
+      "metric": "leakage-rate",
+      "raw": "9.98",
+      "value": 9.98,
+      "qualifier": "exact",
+      "sourceFile": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sourceRow": 21
+    }
+  ],
+  "coverage": {
+    "firstPeriod": "2006",
+    "lastPeriod": "2025"
+  },
+  "issues": [
+    "Actual accepted CSV includes ROC 114 / 2025; catalogue coverage metadata previously ended at 2024. Coverage here is derived from source rows."
+  ]
+}
