@@ -218,5 +218,13 @@
       "status": "done",
       "evidence": "2026-11-13: isolated npm ci, offline data conversion, machinery regeneration, 105 tests and TypeScript, root and Pages builds passed. All 73 machinery records and coordinates preserved with unused contact fields removed. Mocked invalid refreshes preserve existing CSV and metadata."
     }
+  ],
+  "researchReviews": [
+    {
+      "date": "2026-12-03",
+      "scope": "Research only; no feature selected or implemented and no source data refreshed.",
+      "baselineCommit": "3869395",
+      "findings": "Shortlist sewage connections b84b1ca7-90ca-4f1a-a9a5-e706c04dcda2 (CSV updated 2026-11-18) and water-related fields of monthly environmental statistics 0ca1226a-14e3-428c-ba60-7064e66b0003 (catalogue updated 2026-11-27, advertised coverage through October). Existing hydromet has an October edition published 2026-11-16. Exclude public-works statistics b60ae44f-2c0e-4b9f-b76c-914db5213c78 because taipei-1999-map already uses it. See progress.md for limitations and other exclusions."
+    }
   ]
 }
