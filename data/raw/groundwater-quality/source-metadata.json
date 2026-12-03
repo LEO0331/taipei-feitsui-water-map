@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "datasetId": "39a1870f-5bd3-49e7-8058-19742b0a5aaa",
+      "title": "112年臺北市地下水質檢測結果",
+      "pageUrl": "https://data.taipei/dataset/detail?id=39a1870f-5bd3-49e7-8058-19742b0a5aaa",
+      "resourceUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=abe46f6c-7958-44be-8906-8d8ce8709d04",
+      "file": "groundwater-2023-506ba4ad5ae405ae.csv",
+      "sha256": "506ba4ad5ae405ae25d29f1f60e95769be42b1a6b6abec7e88dc874ddf6cfd51",
+      "retrievedAt": "2026-12-03T00:36:07.083Z",
+      "publishedAt": "2024-10-17"
+    },
+    {
+      "datasetId": "39a1870f-5bd3-49e7-8058-19742b0a5aaa",
+      "title": "113年臺北市地下水質檢測結果",
+      "pageUrl": "https://data.taipei/dataset/detail?id=39a1870f-5bd3-49e7-8058-19742b0a5aaa",
+      "resourceUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=0203367c-30c0-404d-8e0f-555080e93e57",
+      "file": "groundwater-2024-4c782a971b467510.csv",
+      "sha256": "4c782a971b4675106e94bbf632a5b330a6eb5a19b99c94f70497a2a88ed6bc8f",
+      "retrievedAt": "2026-12-03T00:36:07.083Z",
+      "publishedAt": "2024-12-05"
+    },
+    {
+      "datasetId": "39a1870f-5bd3-49e7-8058-19742b0a5aaa",
+      "title": "114年地下水質監測結果",
+      "pageUrl": "https://data.taipei/dataset/detail?id=39a1870f-5bd3-49e7-8058-19742b0a5aaa",
+      "resourceUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=4f58b0b8-0e77-460f-acd1-da008e08aa8a",
+      "file": "groundwater-2025-2d51674a6fc5b404.csv",
+      "sha256": "2d51674a6fc5b404f063dd5f817a4473cf59d1312b32912a0075316d15c25d85",
+      "retrievedAt": "2026-12-03T00:36:07.083Z",
+      "publishedAt": "2025-12-19"
+    },
+    {
+      "datasetId": "39a1870f-5bd3-49e7-8058-19742b0a5aaa",
+      "title": "115年臺北市地下水質檢測結果",
+      "pageUrl": "https://data.taipei/dataset/detail?id=39a1870f-5bd3-49e7-8058-19742b0a5aaa",
+      "resourceUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=5fdf0ed2-865a-4492-8676-17c2fec5f119",
+      "file": "groundwater-2026-20b45af93b5999d2.csv",
+      "sha256": "20b45af93b5999d29fb5c23c6043dc093a798b5de044ca5a8ed152ab264f515a",
+      "retrievedAt": "2026-12-03T00:36:07.083Z",
+      "publishedAt": "2026-10-16"
+    }
+  ]
+}

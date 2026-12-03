@@ -5,3 +5,10 @@ data/raw/storm-rainfall-rented-machinery-sites/official-1.csv -text -diff -white
 data/raw/preparedness-decision/*.kml -text -diff -whitespace
 data/raw/river-water-policy/* -text -diff -whitespace
 public/data/river-water-policy/** -text
+data/raw/sewer-connections/*.csv -text -diff -whitespace
+data/raw/wastewater-statistics/*.csv -text -diff -whitespace
+data/raw/groundwater-quality/*.csv -text -diff -whitespace
+data/raw/leakage-rates/*.csv -text -diff -whitespace
+data/raw/feitsui-water/source-bytes/* -text -diff -whitespace
+data/raw/feitsui-hydromet/source-bytes/* -text -diff -whitespace
+data/raw/feitsui-operation/source-bytes/* -text -diff -whitespace

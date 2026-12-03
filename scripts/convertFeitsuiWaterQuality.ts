@@ -188,25 +188,32 @@ async function main() {
     resourceIndex = {};
   }
   const resourceTitleByFile = new Map((resourceIndex.resources ?? []).map((resource) => [resource.file, resource.title]));
+  const indexedPeriods = new Set<string>();
+  for (const title of resourceTitleByFile.values()) {
+    try { indexedPeriods.add(parseRocYearMonthFromFilename(title).period); } catch { /* Retain legacy unparseable metadata as an explicit fallback. */ }
+  }
   const records: WaterQualityRecord[] = [];
   const issues: ConversionIssue[] = [];
+  const supersededCsvFiles: string[] = [];
 
   for (const file of files) {
     const fullPath = path.join(rawDir, file);
     if (file.endsWith('.csv')) {
       try {
+        if (indexedPeriods.has(parseRocYearMonthFromFilename(file).period)) { supersededCsvFiles.push(file); continue; }
         records.push(...csvRowsToRecords(file, parseCsv(decodeText(await readFile(fullPath)))));
       } catch (error) {
         issues.push({ file, message: String(error) });
       }
     }
     if (file.endsWith('.json') && !['manual-resources.json', 'resource-index.json'].includes(file)) {
+      if (resourceTitleByFile.size && !resourceTitleByFile.has(file)) continue;
       try {
         const json = JSON.parse(await readFile(fullPath, 'utf8')) as {
           result?: { results?: Array<Record<string, unknown>> };
           resource?: { title?: string };
         };
-        records.push(...jsonRowsToRecords(file, json.result?.results ?? [], json.resource?.title ?? resourceTitleByFile.get(file)));
+        records.push(...jsonRowsToRecords(file, json.result?.results ?? [], resourceTitleByFile.get(file) ?? json.resource?.title));
       } catch (error) {
         issues.push({ file, message: String(error) });
       }
@@ -218,7 +225,7 @@ async function main() {
   const summary = buildWaterQualitySummary(records);
   const report = {
     generatedAt: new Date().toISOString(),
-    rawDirectory: rawDir,
+    rawDirectory: 'data/raw/feitsui-water',
     recordCount: records.length,
     periods: summary.periods,
     stations: [...new Set(records.map((record) => record.stationName))],
@@ -231,6 +238,8 @@ async function main() {
     },
     summaryRows: records.filter((record) => record.isSummaryRow).map((record) => record.stationName),
     coordinatePolicy: 'Only stations with verified coordinates in station-locations.json should render as map markers.',
+    sourceSelection: 'Catalogue-bound JSON resources take precedence over optional CSV copies of the same period. Historical raw files are retained.',
+    supersededCsvFiles,
     issues,
   };
 

@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "datasetId": "3712cb95-492a-480f-83b6-02e30f318868",
+      "title": "臺北自來水事業處歷年漏水率統計表",
+      "pageUrl": "https://data.taipei/dataset/detail?id=3712cb95-492a-480f-83b6-02e30f318868",
+      "resourceUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=4cc825c3-1a56-419a-89e2-cac3d25593c2",
+      "file": "leakage-rates-1a5088db3ba6e3b4.csv",
+      "sha256": "1a5088db3ba6e3b48404d593968f68c45a761e9a03393a5f6ac178311770fca0",
+      "retrievedAt": "2026-12-03T00:36:06.543Z",
+      "publishedAt": "2026-09-02"
+    }
+  ]
+}

@@ -18,9 +18,11 @@ const STATIC_ASSETS = [
   'data/hydromet-daily-records.json',
   'data/hydromet-monthly-summary.json',
   'data/hydromet-parameter-series.json',
+  'data/hydromet-conversion-report.json',
   'data/operation-daily-records.json',
   'data/operation-monthly-summary.json',
   'data/operation-parameter-series.json',
+  'data/operation-conversion-report.json',
   'data/feitsui-reservoir-operation-monthly-reports/records.json',
   'data/feitsui-reservoir-operation-monthly-reports/summary.json',
   'data/feitsui-reservoir-operation-monthly-reports/monthly-summary.json',
@@ -70,6 +72,10 @@ const STATIC_ASSETS = [
   'data/carlson-trophic-state-index-summary.json',
   'data/carlson-trophic-state-index-latest.json',
   'data/feitsui-water-summary.json',
+  'data/sewer-connections/snapshot.json',
+  'data/wastewater-statistics/snapshot.json',
+  'data/groundwater-quality/snapshot.json',
+  'data/leakage-rates/snapshot.json',
   'data/conversion-report.json'
 ];
 

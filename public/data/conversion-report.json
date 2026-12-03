@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-07-02T06:24:54.551Z",
-  "rawDirectory": "/Users/Leo/Documents/taipei-feitsui-water-map/data/raw/feitsui-water",
-  "recordCount": 1764,
+  "generatedAt": "2026-12-03T00:42:51.329Z",
+  "rawDirectory": "data/raw/feitsui-water",
+  "recordCount": 1904,
   "periods": [
     "2015-07",
     "2015-08",
@@ -128,7 +128,17 @@
     "2025-09",
     "2025-10",
     "2025-11",
-    "2026-03"
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
   ],
   "stations": [
     "大壩上",
@@ -279,9 +289,23 @@
     "表水平均值",
     "表水平均值",
     "表水平均值",
+    "表水平均值",
+    "表水平均值",
+    "表水平均值",
+    "表水平均值",
+    "表水平均值",
+    "表水平均值",
+    "表水平均值",
+    "表水平均值",
+    "表水平均值",
+    "表水平均值",
     "表水平均值"
   ],
   "coordinatePolicy": "Only stations with verified coordinates in station-locations.json should render as map markers.",
+  "sourceSelection": "Catalogue-bound JSON resources take precedence over optional CSV copies of the same period. Historical raw files are retained.",
+  "supersededCsvFiles": [
+    "115年3月翡翠水庫水質月報表.csv"
+  ],
   "issues": [],
   "riverWaterQuality": {
     "generatedAt": "2026-07-02T06:24:56.385Z",

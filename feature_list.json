@@ -1,6 +1,14 @@
 {
   "features": [
     {
+      "id": "feat-024",
+      "name": "December water dataset expansion and Feitsui refresh",
+      "description": "Add sewage connection coverage, monthly wastewater statistics, groundwater monitoring and official leakage rates in the existing bilingual static dashboard, and refresh Feitsui weather, water quality and operations from verified official resources.",
+      "dependencies": ["feat-001", "feat-008", "feat-010"],
+      "status": "done",
+      "evidence": "2026-12-03: four new lazy bilingual modules: sewer78 values/October2026, wastewater1730/346months, groundwater768/observed2023Q1–2026Q3, leakage20years/2006–2025. Feitsui quality1904/136months, weather4110/135months, operation4083/134months throughOctober2026; inconsistent source months explicitly excluded with visible source-quality notices. Exact init.sh, source hash/envelope verification,128 tests+TypeScript, root/Pages builds passed;89 legacy and31 new production Edge checks passed including25 destinations,mobile,CSV,retry,offline. Other-dashboard exclusions retained; no inferred coordinates or qualifier imputation. See docs/water-expansion-source-audit.md and evidence."
+    },
+    {
       "id": "feat-001",
       "name": "Baseline Static Water Map",
       "description": "Vite + React + TypeScript + Leaflet app with bilingual UI, static local JSON data, dashboard, station map, and data table.",

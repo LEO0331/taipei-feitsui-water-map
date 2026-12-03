@@ -1,5 +1,5 @@
 {
-  "latestPeriod": "2026-03",
+  "latestPeriod": "2026-10",
   "periods": [
     "2015-07",
     "2015-08",
@@ -126,18 +126,28 @@
     "2025-09",
     "2025-10",
     "2025-11",
-    "2026-03"
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
   ],
   "stationCount": 14,
   "latestStationCount": 13,
   "summaryCards": {
-    "latestPeriod": "2026-03",
+    "latestPeriod": "2026-10",
     "latestStationCount": "13",
-    "surfaceAverageTurbidity": "1.07",
-    "surfaceAveragePH": "7.42",
-    "surfaceAverageDissolvedOxygen": "8.88",
-    "highestAlgaeStation": "鷺鷥潭 2648",
-    "highestTotalPhosphorusStation": "大壩上 13",
-    "lowestTransparencyStation": "黃櫸皮寮 4"
+    "surfaceAverageTurbidity": "1.78",
+    "surfaceAveragePH": "9.28",
+    "surfaceAverageDissolvedOxygen": "8.9",
+    "highestAlgaeStation": "黃櫸皮寮 3960",
+    "highestTotalPhosphorusStation": "黃櫸皮寮 16",
+    "lowestTransparencyStation": "灣潭上 2.2"
   }
 }

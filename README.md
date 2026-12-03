@@ -22,7 +22,20 @@ Navigation is grouped to keep the interface usable on desktop and mobile.
 | Reservoir | Hydrometeorology, reservoir operation, sedimentation surveys, Carlson Trophic State Index |
 | Rivers & Ecology | Taipei river water quality, historical benthic species survey, historical amphibian survey, historical butterfly survey |
 | Urban Water & Preparedness | Heavy-Rain Preparedness Decision Support, pumping stations, contracted storm machinery sites, sedimentation basins, park water-safety equipment |
-| Water Services | Taipei Water support to Taiwan Water, clear-water quality, business KPIs |
+| Water Services | Taipei Water support to Taiwan Water, clear-water quality, business KPIs, sewer connections, wastewater & river statistics, groundwater quality, official leakage rates |
+
+### Water-services additions (December 2026)
+
+Four independent, lazy-loaded panels use the existing bilingual filters, cards, charts, raw-value tables and filtered CSV exports. Direct links work at `/#sewer-connections`, `/#wastewater-statistics`, `/#groundwater-quality` and `/#leakage-rates` (prefix `/taipei-feitsui-water-map/` on GitHub Pages). Opening one directly loads its own static snapshot without loading the legacy reservoir/ecology datasets.
+
+- **Sewer connections:** the accepted official CSV is an October 2026 snapshot of the city total and twelve districts. It is not a historical district series. The published connection rate is preserved; the three connection categories must not be combined to invent that rate.
+- **Wastewater & river statistics:** monthly citywide sewer coverage, wastewater treatment rates and river BOD statistics. Historical literal zeros and rates above 100% are retained with source caveats. These aggregate river figures are not independent station measurements or evidence that sewer works caused water-quality changes.
+- **Groundwater quality:** quarterly well observations retain source well names and detection limits. Empty published quarters remain missing; observation coverage ends at the latest quarter with reported results. No inferred sample dates, coordinates or drinking-water safety classifications are added.
+- **Official leakage rates:** annual published leakage percentages are distinct from the business panel's approximate unbilled-water difference. The actual accepted file extends through 2025 even though the catalogue's coverage end date is older.
+
+All four panels retain source URLs, retrieval dates, original-file SHA-256 hashes and row lineage. Censored and missing values are not plotted as exact measurements. Original bytes live under `data/raw/<module>/`; offline conversion verifies those bytes before generating `public/data/<module>/snapshot.json`. See the [source audit and verification](docs/water-expansion-source-audit.md).
+
+Feitsui water quality, weather and operations now extend through October 2026. Source-quality notices disclose excluded months: weather August 2017 (duplicate dates), and operations February 2025 / April 2026 (dates outside the source month). Original evidence is retained; those gaps are not filled or presented as complete coverage.
 
 ### Important historical datasets
 
@@ -113,6 +126,8 @@ npm run data:fetch:storm-machinery
 npm run data:convert:storm-machinery
 npm run data:convert:reservoir-sedimentation-surveys
 npm run data:convert:preparedness
+npm run data:convert:water-expansion
+npm run data:verify:water-expansion
 ```
 
 `npm run fetch:data` performs network I/O and can rewrite raw source files. Use it only when intentionally refreshing source data.

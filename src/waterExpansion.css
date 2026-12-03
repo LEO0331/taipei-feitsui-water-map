@@ -1,0 +1,16 @@
+.water-expansion { min-width: 0; }
+.water-expansion .chart-card, .water-expansion .table-panel { min-width: 0; padding: 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.water-expansion .chart-card h3 { margin-top: 0; }
+.water-expansion .charts { grid-template-columns: minmax(0, 1fr); }
+.water-expansion .table-panel { margin-top: 14px; }
+.water-expansion .table-wrap:focus-visible { outline: 2px solid var(--accent, #0f766e); outline-offset: 3px; }
+.water-expansion .pagination { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+.water-expansion .pagination button, .water-expansion .filters button, .water-expansion button { min-height: 44px; }
+.water-expansion .filters { position: static; }
+.water-expansion .filters label { font-size: .875rem; }
+.water-expansion .notice-block, .water-expansion .card, .water-expansion .source-provenance { overflow-wrap: anywhere; }
+.water-expansion .source-provenance { display: grid; gap: 12px; }
+.water-expansion .source-provenance p { margin: 4px 0; }
+.water-expansion .source-provenance code { font-size: .8rem; }
+.water-expansion .data-issues { max-height: 240px; overflow-y: auto; }
+.water-expansion .data-issues li + li { margin-top: 8px; }

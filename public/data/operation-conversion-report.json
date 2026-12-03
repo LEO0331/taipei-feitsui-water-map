@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-07-13T01:16:41.276Z",
-  "rawDirectory": "D:\\Practice\\taipei-feitsui-water-map\\data\\raw\\feitsui-operation",
-  "recordCount": 3961,
+  "generatedAt": "2026-12-03T00:42:53.336Z",
+  "rawDirectory": "data/raw/feitsui-operation",
+  "recordCount": 4083,
   "periods": [
     "2015-07",
     "2015-08",
@@ -118,7 +118,6 @@
     "2024-11",
     "2024-12",
     "2025-01",
-    "2025-02",
     "2025-03",
     "2025-04",
     "2025-05",
@@ -132,152 +131,28 @@
     "2026-01",
     "2026-02",
     "2026-03",
-    "2026-04"
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
   ],
+  "sourceExclusions": [
+    {
+      "title": " 115年4月翡翠水庫運轉資料",
+      "error": "Error: Monthly dates disagree with source period 2026-04: 2026-03-31"
+    },
+    {
+      "title": "114年2月翡翠水庫運轉資料",
+      "error": "Error: Monthly dates disagree with source period 2025-02: 2025-01-29, 2025-01-30, 2025-01-31"
+    }
+  ],
+  "incompletePeriods": [],
   "notes": [
     "Reads API JSON resources and optional manually placed UTF-8-SIG or Big5/CP950-compatible CSV files.",
-    "Water-level categories are neutral exploration bands only; they are not official thresholds or drought/flood determinations."
+    "Water-level categories are neutral exploration bands only; they are not official thresholds or drought/flood determinations.",
+    "Official indexed resource titles override obsolete discovery labels. Out-of-resource-period dates are excluded without rewriting raw dates; non-daily summary rows are omitted."
   ],
-  "issues": [
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-01 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-02 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-03 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-04 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-05 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-06 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-07 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-08 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-09 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-10 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-11 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-12 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-13 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-14 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-15 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-16 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-17 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-18 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-19 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-20 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-21 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-22 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-23 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-24 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-25 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-26 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-27 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-28 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-29 does not match resource period 2022-06."
-    },
-    {
-      "file": "111年6月翡翠水庫運轉資料",
-      "message": "Row date 2022-04-30 does not match resource period 2022-06."
-    },
-    {
-      "file": "9b02b8d9-eb11-4ee6-a22a-60132a9919f5.json",
-      "message": "Could not parse operation date: 日平均"
-    },
-    {
-      "file": "115年4月翡翠水庫運轉資料",
-      "message": "Row date 2026-03-31 does not match resource period 2026-04."
-    },
-    {
-      "file": "114年2月翡翠水庫運轉資料",
-      "message": "Row date 2025-01-29 does not match resource period 2025-02."
-    },
-    {
-      "file": "114年2月翡翠水庫運轉資料",
-      "message": "Row date 2025-01-30 does not match resource period 2025-02."
-    },
-    {
-      "file": "114年2月翡翠水庫運轉資料",
-      "message": "Row date 2025-01-31 does not match resource period 2025-02."
-    }
-  ]
+  "issues": []
 }
